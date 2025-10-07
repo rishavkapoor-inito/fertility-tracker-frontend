@@ -1,0 +1,89 @@
+# Xcode
+#
+build/
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcuserdatad/
+*.xcscmblueprint
+
+# Swift Package Manager
+#
+Packages/
+Package.pins
+Package.resolved
+.swiftpm/xcode/package.xcworkspace/
+
+# CocoaPods
+#
+Pods/
+Podfile.lock
+
+# Carthage
+#
+Carthage/Build/
+
+# Fastlane
+#
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# App-specific temporary data
+#
+*.swp
+*.lock
+*.DS_Store
+*.idea/
+*.vscode/
+*.env
+*.log
+
+# Firebase / Google Services
+#
+GoogleService-Info.plist
+
+# Custom uploads (keep folder, ignore files)
+#
+uploads/*
+!uploads/.gitkeep
+
+# User data / credentials
+#
+*.key
+*.pem
+*.p12
+*.cer
+*.mobileprovision
+*.ipa
+
+# Symbol files
+#
+*.dSYM.zip
+*.dSYM
+
+# Generated documentation
+#
+docs/
+
+# Playgrounds
+#
+timeline.xctimeline
+playground.xcworkspace
+
+# SwiftUI previews cache
+#
+.previews/
+
+# Xcode Cloud / CI artifacts
+#
+.xcodecloud/
+
+# Misc
+#
+*.orig
+*.rej
+
